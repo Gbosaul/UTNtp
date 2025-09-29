@@ -1,0 +1,62 @@
+#contacto main{
+    margin-top: 150px;
+}
+
+.form-wrapper{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap-reverse;
+}
+
+.form-wrapper form{
+    display: flex;
+    background: #3BD1CD;
+    background: radial-gradient(72% 91% at 50% 0%, rgba(59, 209, 204, 0.67) 0%, rgba(59, 209, 204, 0) 100%);
+    flex-direction: column;
+    padding: 30px;
+    gap: 15px;
+    border-radius: 37px;
+    width: 400px;
+    margin: 30px;
+    
+}
+
+label{
+    color: #EFEFEF;
+}
+input{
+    background-color: #EFEFEF;
+    border-radius: 20px;
+    height: 27px;
+    border: none;
+    padding: 5px 10px;
+}
+
+textarea{
+        min-height: 70px;
+        border-radius: 20px;
+        background-color: #EFEFEF;
+        border: none;
+        padding: 10px 10px;
+}
+
+button{
+    border: none;
+}
+
+#contacto .f-social{
+    color: #EFEFEF;
+}
+
+#contacto .f-social ul li{
+    width: 29.5px;
+    height: 29.5px;
+    list-style: none;
+    padding: 5px;
+}
+
+#contacto .f-social img{
+    height: 29.5px;
+    width: 29.5px;
+}
+

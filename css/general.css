@@ -1,0 +1,75 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    background-color: #0A0A0A;
+}
+
+header{
+    display: flex;
+    background-color: rgba(0, 0, 0, 0.32);
+    backdrop-filter: blur(19px);
+    -webkit-backdrop-filter: blur(19px);
+    position: fixed;
+    justify-content: space-between;
+    align-items: center;
+    width: 81%;
+    max-width: 700px;
+    border-radius: 37px;
+    padding: 5px 10px;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 5;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 0.602187px 0.301094px -1.08333px, rgba(0, 0, 0, 0.15) 0px 2.28853px 1.14427px -2.16667px, rgba(0, 0, 0, 0.09) 0px 10px 5px -3.25px;
+}
+
+header nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 700px;
+}
+
+
+nav img{
+    max-width: 70px;
+    margin: 8px 10px 8px 10px;
+    padding: 0px;
+}
+
+.nav-link{
+    color: #EFEFEF;
+    padding: 10px;
+    margin: 8px 10px 8px 10px;
+    text-decoration: none;
+}
+
+
+
+.button-1{
+    text-decoration: none;
+    color: black;
+    background-color: #EFEFEF;
+    padding: 15px 20px;
+    border-radius: 40px;
+    transition: 0.4s;
+}
+
+.button-2{
+     text-decoration: none;
+    color: black;
+    background-color: #EFEFEF;
+    padding: 8px 20px;
+    border-radius: 40px;
+    transition: 0.4s;
+}
+
+
+.button-1:hover, .button-2:hover{
+    background-color: #D152DB;
+    color: #EFEFEF;
+    transition: 0.4s;
+}
